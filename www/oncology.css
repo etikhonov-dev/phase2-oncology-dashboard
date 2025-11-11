@@ -1,0 +1,336 @@
+/* Custom CSS for Phase 2 Oncology Application */
+
+/* Global styles */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Navbar hover fix */
+.navbar-nav .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+  color: #18BC9C !important;
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:focus {
+  background-color: rgba(255, 255, 255, 0.15) !important;
+  color: #18BC9C !important;
+}
+
+.navbar-nav .nav-link.active {
+  background-color: rgba(255, 255, 255, 0.2) !important;
+  font-weight: 600;
+}
+
+/* Card enhancements */
+.card {
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  transition: box-shadow 0.3s ease;
+  margin-bottom: 20px;
+}
+
+.card:hover {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.card-header {
+  background-color: #f8f9fa;
+  border-bottom: 2px solid #dee2e6;
+  font-weight: 600;
+}
+
+/* Value boxes */
+.bslib-value-box {
+  transition: transform 0.2s ease;
+  border-radius: 8px;
+}
+
+.bslib-value-box:hover {
+  transform: translateY(-2px);
+}
+
+/* Alert boxes */
+.alert {
+  border-radius: 8px;
+  border-left: 4px solid;
+}
+
+.alert-success {
+  border-left-color: #27ae60;
+  background-color: #d4edda;
+}
+
+.alert-danger {
+  border-left-color: #e74c3c;
+  background-color: #f8d7da;
+}
+
+.alert-info {
+  border-left-color: #3498db;
+  background-color: #d1ecf1;
+}
+
+/* Button enhancements */
+.btn {
+  transition: all 0.2s ease;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.btn-outline-primary:hover {
+  background-color: #2C3E50;
+  border-color: #2C3E50;
+}
+
+.btn-outline-info:hover {
+  background-color: #3498db;
+  border-color: #3498db;
+}
+
+/* Input controls */
+.form-control,
+.selectize-input {
+  border-radius: 5px;
+  border: 1px solid #ced4da;
+  transition: border-color 0.3s ease;
+}
+
+.form-control:focus,
+.selectize-input.focus {
+  border-color: #2C3E50;
+  box-shadow: 0 0 0 0.2rem rgba(44, 62, 80, 0.25);
+}
+
+/* Slider inputs */
+.irs--flat .irs-bar {
+  background-color: #2C3E50;
+}
+
+.irs--flat .irs-handle {
+  border-color: #2C3E50;
+  background-color: #2C3E50;
+}
+
+.irs--flat .irs-from,
+.irs--flat .irs-to,
+.irs--flat .irs-single {
+  background-color: #2C3E50;
+}
+
+/* Plotly customization */
+.plotly {
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+/* Table styling */
+table {
+  font-size: 0.95em;
+}
+
+table th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  border-bottom: 2px solid #dee2e6;
+  padding: 12px;
+}
+
+table td {
+  padding: 10px;
+}
+
+table.table-striped tbody tr:nth-of-type(odd) {
+  background-color: rgba(0,0,0,.02);
+}
+
+table.table-hover tbody tr:hover {
+  background-color: #f1f3f5;
+}
+
+table.table-bordered {
+  border: 1px solid #dee2e6;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Modal styling */
+.modal-content {
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.modal-header {
+  background-color: #2C3E50;
+  color: white;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.modal-title {
+  font-weight: 600;
+}
+
+/* Notification styling */
+.shiny-notification {
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  border-left: 4px solid;
+}
+
+.shiny-notification-message {
+  border-left-color: #27ae60;
+}
+
+.shiny-notification-error {
+  border-left-color: #e74c3c;
+}
+
+.shiny-notification-warning {
+  border-left-color: #f39c12;
+}
+
+/* Headings */
+h4, h5 {
+  color: #2C3E50;
+  font-weight: 600;
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+
+h4 i, h5 i {
+  color: #3498db;
+  margin-right: 8px;
+}
+
+/* Text utilities */
+.text-muted {
+  color: #6c757d !important;
+  font-size: 0.9em;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .card {
+    margin-bottom: 15px;
+  }
+
+  .bslib-value-box {
+    margin-bottom: 15px;
+  }
+
+  h4 {
+    font-size: 1.3em;
+  }
+
+  h5 {
+    font-size: 1.1em;
+  }
+}
+
+/* Print styles */
+@media print {
+  .navbar,
+  .btn,
+  .form-control,
+  .selectize-input {
+    display: none !important;
+  }
+
+  .card {
+    box-shadow: none;
+    border: 1px solid #dee2e6;
+    page-break-inside: avoid;
+  }
+
+  body {
+    font-size: 12pt;
+  }
+}
+
+/* Accessibility */
+.btn:focus,
+.form-control:focus {
+  outline: 2px solid #3498db;
+  outline-offset: 2px;
+}
+
+/* Animation classes */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-in;
+}
+
+/* Custom utility classes for oncology colors */
+.response-cr {
+  color: #08519c;
+  font-weight: bold;
+}
+
+.response-pr {
+  color: #6baed6;
+  font-weight: bold;
+}
+
+.response-sd {
+  color: #bdbdbd;
+  font-weight: bold;
+}
+
+.response-pd {
+  color: #d62728;
+  font-weight: bold;
+}
+
+.biomarker-positive {
+  color: #2ca02c;
+  font-weight: bold;
+}
+
+.biomarker-negative {
+  color: #ff7f0e;
+  font-weight: bold;
+}
+
+/* Decision indicators */
+.decision-go {
+  background-color: #d4edda;
+  border: 2px solid #27ae60;
+  padding: 15px;
+  border-radius: 8px;
+  font-size: 1.1em;
+}
+
+.decision-no-go {
+  background-color: #f8d7da;
+  border: 2px solid #e74c3c;
+  padding: 15px;
+  border-radius: 8px;
+  font-size: 1.1em;
+}
